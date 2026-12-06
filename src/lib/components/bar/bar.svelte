@@ -27,7 +27,7 @@
 >
 	<div>
 		Paper Bits - Opinionated read-me generator tool for Hack Club ships -
-		<a class="underline" href="https://github.com/reztheperson/paper-bit">Repo</a>
+		<a class="underline" href="https://github.com/r3z4dotnet/paper-bit">Repo</a>
 	</div>
 
 	<button
