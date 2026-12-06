@@ -7,7 +7,7 @@
 </script>
 
 <div
-	class="h-full w-full rounded-lg border-4 border-ctp-surface0 p-3 px-4 transition duration-75 hover:border-ctp-surface1"
+	class="flex-1 overflow-auto rounded-lg border-4 border-ctp-surface0 p-3 px-4 transition duration-75 hover:border-ctp-surface1"
 	id="render"
 >
 	{#each templates[$template].sections as section, i (i)}

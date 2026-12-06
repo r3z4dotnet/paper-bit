@@ -1,0 +1,109 @@
+name = "Go CLI"
+
+[[sections]]
+label = "Project Info"
+mandatory = true
+inputs = [
+	{ label = "Binary Name", type = "text", placeholder = "gopherctl" },
+	{ label = "Project One-liner", type = "text", placeholder = "A fast, single-binary CLI tool for managing local workflows." },
+]
+render = '''
+# {0}
+
+{1}
+'''
+
+[[sections]]
+label = "Features"
+mandatory = true
+inputs = [
+	{ label = "Feature 1", type = "text", placeholder = "Single static binary with zero runtime dependencies" },
+	{ label = "Feature 2", type = "text", placeholder = "Cross-platform support for Linux, macOS, and Windows" },
+	{ label = "Feature 3", type = "text", placeholder = "Structured JSON and human-readable terminal output" },
+]
+render = '''
+## Features
+
+- {0}
+- {1}
+- {2}
+'''
+
+[[sections]]
+label = "Installation"
+mandatory = true
+inputs = [
+	{ label = "Go Module Path", type = "text", placeholder = "github.com/username/gopherctl" },
+	{ label = "Binary Name", type = "text", placeholder = "gopherctl" },
+]
+render = '''
+## Installation
+
+### Using `go install`
+
+```bash
+go install {0}@latest
+```
+
+### Build from Source
+
+```bash
+git clone https://{0}.git
+cd {1}
+go build -o {1} .
+```
+'''
+
+[[sections]]
+label = "Usage"
+mandatory = true
+inputs = [
+	{ label = "Binary Name", type = "text", placeholder = "gopherctl" },
+	{ label = "Primary Command Example", type = "text", placeholder = "gopherctl init --config ./config.toml" },
+	{ label = "Secondary Command Example", type = "text", placeholder = "gopherctl run --verbose" },
+]
+render = '''
+## Usage
+
+```bash
+# Run with default options
+{1}
+
+# Run with additional flags
+{2}
+
+# View all available flags and subcommands
+{0} --help
+```
+'''
+
+[[sections]]
+label = "Flags"
+mandatory = false
+inputs = [
+	{ label = "Flag 1", type = "text", placeholder = "--config, -c" },
+	{ label = "Flag 1 Description", type = "text", placeholder = "Path to configuration file (default: ~/.config/app.toml)" },
+	{ label = "Flag 2", type = "text", placeholder = "--verbose, -v" },
+	{ label = "Flag 2 Description", type = "text", placeholder = "Enable debug logging output" },
+]
+render = '''
+## Flags
+
+| Flag | Description |
+| :--- | :--- |
+| `{0}` | {1} |
+| `{2}` | {3} |
+'''
+
+[[sections]]
+label = "License"
+mandatory = false
+inputs = [
+	{ label = "License Type", type = "text", placeholder = "GPL-3.0-or-later" },
+	{ label = "License File", type = "text", placeholder = "LICENSE" },
+]
+render = '''
+## License
+
+Distributed under the **{0}** license. See [`{1}`](./{1}) for more information.
+'''

@@ -5,22 +5,94 @@ label = "Project Info"
 mandatory = true
 inputs = [
 	{ label = "Project Name", type = "text", placeholder = "Awesomeness" },
-	{ label = "Project One liner", type = "url", placeholder = "A project that lets you be awesome!" },
+	{ label = "Project One-liner", type = "text", placeholder = "A lightweight zero-dependency web app that lets you be awesome." },
+	{ label = "Live Demo URL", type = "url", placeholder = "https://awesomeness.example.com" },
 ]
 render = '''
 # {0}
 
 {1}
+
+Live Demo: [{2}]({2})
 '''
+
 [[sections]]
-label = "Project Info"
+label = "Preview Screenshot"
+mandatory = false
+inputs = [
+	{ label = "Alt Text", type = "text", placeholder = "App Preview" },
+	{ label = "Image Path or URL", type = "text", placeholder = "./assets/preview.png" },
+]
+render = '''
+![{0}]({1})
+'''
+
+[[sections]]
+label = "Features"
 mandatory = true
 inputs = [
-	{ label = "Project Name", type = "text", placeholder = "Awesomeness" },
-	{ label = "Project One liner", type = "url", placeholder = "A project that lets you be awesome!" },
+	{ label = "Feature 1", type = "text", placeholder = "Zero build step, runs directly in any modern browser" },
+	{ label = "Feature 2", type = "text", placeholder = "Responsive layout with local storage persistence" },
+	{ label = "Feature 3", type = "text", placeholder = "Keyboard shortcuts for fast navigation" },
 ]
 render = '''
-# {0}
+## Features
 
-{1}
+- {0}
+- {1}
+- {2}
+'''
+
+[[sections]]
+label = "Getting Started"
+mandatory = true
+inputs = [
+	{ label = "Repository URL", type = "url", placeholder = "https://github.com/username/awesomeness.git" },
+	{ label = "Directory Name", type = "text", placeholder = "awesomeness" },
+	{ label = "Local Port", type = "text", placeholder = "8080" },
+]
+render = '''
+## Getting Started
+
+Clone the repository and serve the directory locally:
+
+```bash
+git clone {0}
+cd {1}
+python3 -m http.server {2}
+```
+
+Then open `http://localhost:{2}` in your browser.
+'''
+
+[[sections]]
+label = "Project Structure"
+mandatory = false
+inputs = [
+	{ label = "Entry HTML", type = "text", placeholder = "index.html" },
+	{ label = "Main Script", type = "text", placeholder = "src/app.js" },
+	{ label = "Stylesheet", type = "text", placeholder = "src/style.css" },
+]
+render = '''
+## Project Structure
+
+```text
+.
+├── {0}        # Main markup entry point
+├── {1}       # Core application logic
+└── {2}    # Styling and layout
+```
+'''
+
+[[sections]]
+label = "License"
+mandatory = false
+inputs = [
+	{ label = "License Type", type = "text", placeholder = "AGPL-3.0-or-later" },
+	{ label = "License File", type = "text", placeholder = "LICENSE" },
+]
+render = '''
+## License
+
+Distributed under the **{0}** license. See [`{1}`](./{1}) for more information.
 '''

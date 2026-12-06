@@ -15,7 +15,7 @@
 	<div class="flex h-full flex-col gap-3 text-ctp-text">
 		<Bar />
 
-		<div class="flex h-full gap-3">
+		<div class="flex min-h-0 flex-1 gap-3">
 			<Inputs />
 			<Render />
 		</div>
