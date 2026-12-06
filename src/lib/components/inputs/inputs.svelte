@@ -4,7 +4,7 @@
 </script>
 
 <div
-	class="flex flex-1 flex-col gap-4 rounded-lg border-4 border-ctp-surface0 p-3 transition duration-75 hover:border-ctp-surface1 overflow-auto"
+	class="flex flex-1 flex-col gap-4 overflow-auto rounded-lg border-4 border-ctp-surface0 p-3 transition duration-75 hover:border-ctp-surface1"
 >
 	<TemplatesSelector />
 
